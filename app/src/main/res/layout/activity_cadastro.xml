@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/frameLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.activities.CadastroActivity">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.5">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp">
+
+
+            <TextView
+                android:id="@+id/text_nome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nome:"
+                app:layout_constraintEnd_toEndOf="@+id/edit_nome"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/edit_nome"
+                app:layout_constraintTop_toBottomOf="@+id/imagePerfil" />
+
+            <EditText
+                android:id="@+id/edit_nome"
+                android:layout_width="350dp"
+                android:layout_height="50dp"
+                android:inputType="text"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/text_nome" />
+
+            <TextView
+                android:id="@+id/text_endereco"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Endereço:"
+                app:layout_constraintEnd_toEndOf="@+id/edit_endereo"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/edit_endereo"
+                app:layout_constraintTop_toBottomOf="@+id/edit_nome" />
+
+            <EditText
+                android:id="@+id/edit_endereo"
+                android:layout_width="350dp"
+                android:layout_height="50dp"
+                android:hint="Rua, Avenida travessa e etc"
+                android:inputType="text"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/text_endereco" />
+
+            <TextView
+                android:id="@+id/text_endnumero"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Número:"
+                app:layout_constraintEnd_toEndOf="@+id/edit_endnumero"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/edit_endnumero"
+                app:layout_constraintTop_toBottomOf="@+id/edit_endereo" />
+
+            <EditText
+                android:id="@+id/edit_endnumero"
+                android:layout_width="80dp"
+                android:layout_height="50dp"
+                android:inputType="text"
+                app:layout_constraintStart_toStartOf="@+id/edit_endereo"
+                app:layout_constraintTop_toBottomOf="@+id/text_endnumero" />
+
+            <EditText
+                android:id="@+id/edit_endcomplemento"
+                android:layout_width="250dp"
+                android:layout_height="50dp"
+                android:hint="Apto, casa e etc"
+                android:inputType="text"
+                app:layout_constraintEnd_toEndOf="@+id/edit_endereo"
+                app:layout_constraintHorizontal_bias="1"
+                app:layout_constraintStart_toEndOf="@+id/edit_endnumero"
+                app:layout_constraintTop_toBottomOf="@+id/text_endcomplemento" />
+
+            <TextView
+                android:id="@+id/text_endcomplemento"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Complemento:"
+                app:layout_constraintEnd_toEndOf="@+id/edit_endcomplemento"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/edit_endcomplemento"
+                app:layout_constraintTop_toBottomOf="@+id/edit_endereo" />
+
+            <TextView
+                android:id="@+id/text_telefone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Telefone:"
+                app:layout_constraintEnd_toEndOf="@+id/edit_Telefone"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/edit_Telefone"
+                app:layout_constraintTop_toBottomOf="@+id/edit_endnumero" />
+
+            <EditText
+                android:id="@+id/edit_Telefone"
+                android:layout_width="200dp"
+                android:layout_height="50dp"
+                android:hint="99-999999999"
+                android:inputType="text"
+                app:layout_constraintStart_toStartOf="@+id/edit_endnumero"
+                app:layout_constraintTop_toBottomOf="@+id/text_telefone" />
+
+            <TextView
+                android:id="@+id/text_email"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Email:"
+                app:layout_constraintEnd_toEndOf="@+id/edit_Email"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/edit_Email"
+                app:layout_constraintTop_toBottomOf="@+id/edit_Telefone" />
+
+            <TextView
+                android:id="@+id/text_confirmaemail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Confirme seu email:"
+                app:layout_constraintEnd_toEndOf="@+id/edit_ConfirmaEmail"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/edit_ConfirmaEmail"
+                app:layout_constraintTop_toBottomOf="@+id/edit_Email" />
+
+            <EditText
+                android:id="@+id/edit_Email"
+                android:layout_width="350dp"
+                android:layout_height="50dp"
+                android:hint="email@email.com.br"
+                android:inputType="text|textEmailAddress"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/text_email" />
+
+            <EditText
+                android:id="@+id/edit_ConfirmaEmail"
+                android:layout_width="350dp"
+                android:layout_height="50dp"
+                android:hint="Confirme seu email"
+                android:inputType="text|textEmailAddress"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/text_confirmaemail" />
+
+            <TextView
+                android:id="@+id/text_psw"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Senha:"
+                app:layout_constraintEnd_toEndOf="@+id/edit_Psw"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/edit_Psw"
+                app:layout_constraintTop_toBottomOf="@+id/edit_ConfirmaEmail" />
+
+            <TextView
+                android:id="@+id/text_confirmapsw"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Confirme sua senha:"
+                app:layout_constraintEnd_toEndOf="@+id/edit_ConfirmaPsw"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/edit_ConfirmaPsw"
+                app:layout_constraintTop_toBottomOf="@+id/edit_ConfirmaEmail" />
+
+            <EditText
+                android:id="@+id/edit_Psw"
+                android:layout_width="170dp"
+                android:layout_height="50dp"
+                android:inputType="text|textPassword"
+                app:layout_constraintStart_toStartOf="@+id/edit_ConfirmaEmail"
+                app:layout_constraintTop_toBottomOf="@+id/text_psw" />
+
+            <EditText
+                android:id="@+id/edit_ConfirmaPsw"
+                android:layout_width="170dp"
+                android:layout_height="50dp"
+                android:ems="10"
+                android:inputType="text"
+                app:layout_constraintEnd_toEndOf="@+id/edit_ConfirmaEmail"
+                app:layout_constraintHorizontal_bias="1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/text_confirmapsw" />
+
+            <TextView
+                android:id="@+id/text_foto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Clique aqui para adicionar uma foto de perfil"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.0" />
+
+            <Button
+                android:id="@+id/btn_limpar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Limpar"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/btn_voltar"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toEndOf="@+id/btn_salvar"
+                app:layout_constraintTop_toBottomOf="@+id/edit_Psw" />
+
+            <Button
+                android:id="@+id/btn_voltar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Voltar"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/edit_ConfirmaPsw"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toEndOf="@+id/btn_limpar"
+                app:layout_constraintTop_toBottomOf="@+id/edit_ConfirmaPsw" />
+
+            <Button
+                android:id="@+id/btn_salvar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Salvar"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/btn_limpar"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="@+id/edit_Psw"
+                app:layout_constraintTop_toBottomOf="@+id/edit_Psw" />
+
+            <ImageView
+                android:id="@+id/imagePerfil"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_marginTop="4dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/baseline_person_pin_24"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/text_foto" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
